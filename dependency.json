@@ -1,0 +1,7 @@
+{
+  "asset": "libmpv-v0.41.0-dev-g77e8f9cfa-40422499258-x86_64-w64-mingw32-lgpl.zip",
+  "url": "https://github.com/mpv-player/mpv/releases/download/git-release/libmpv-v0.41.0-dev-g77e8f9cfa-40422499258-x86_64-w64-mingw32-lgpl.zip",
+  "sha256": "5b83c34417d6ff44e1ff760b5c839890f5014fd0c8043a485bb4c169e34c5fe0",
+  "downloadedAt": "2026-10-27T14:47:09.9871468+00:00",
+  "license": "LGPLv3; see original archive notices"
+}

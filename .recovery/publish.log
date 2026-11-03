@@ -1,0 +1,7 @@
+  正在确定要还原的项目…
+  已还原 E:\JKplayer-dev\JKplayer\JKplayer.csproj (用时 8.23 秒)。
+  已还原 E:\JKplayer-dev\JKplayer.Core\JKplayer.Core.csproj (用时 8.22 秒)。
+  JKplayer.Core -> E:\JKplayer-dev\JKplayer.Core\bin\Release\net9.0\JKplayer.Core.dll
+  JKplayer -> E:\JKplayer-dev\JKplayer\bin\Release\net9.0-windows\win-x64\JKplayer.dll
+  JKplayer -> E:\JKplayer-dev\dist\JKplayer\
+Ready: E:\JKplayer-dev\dist\JKplayer\JKplayer.exe

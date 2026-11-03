@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.buildhome/
+.packages/
+.tools/
+.dev-data/
+artifacts/
+dist/
+.recovery/raw/
+.recovery/roundtrip/
+.recovery/check-hosts/
+.vs/
+*.user
+native/*.dll
+backups/
