@@ -1,10 +1,18 @@
-# JKplayer 使用说明
+# JKmaster 使用说明
+
+JKmaster 是当前统一的产品与工程名称。Git/LFS、Lore、依赖核对及 Skill/MCP 属于后续规划，见 [开发决策](docs/DEVELOPMENT-DECISIONS.md)。
+
+## 许可证
+
+除另有注明的第三方组件外，JKmaster 自有源码和原创项目材料采用 GNU General Public License version 3 or later（GPL-3.0-or-later）授权，完整条款见根目录 [LICENSE](LICENSE)。
+
+仓库和发布包中的第三方组件不因 JKmaster 采用 GPL 而改变其原有许可证。各组件的版权声明和许可证保留在对应子目录中。
 
 Windows 视频与图片收藏查看器，支持项目隔离、标签筛选、评语和播放进度。安装包已包含运行环境及播放引擎，Windows 10 1809 或更新版本的 x64 电脑无需另装依赖。
 
 ## 安装、更新与卸载
 
-双击 Setup.exe，选择安装目录。默认创建桌面和开始菜单快捷方式。更新前退出 JKplayer，再安装到原目录；更新会保留本机项目、收藏索引、标签和设置。
+双击 Setup.exe，选择安装目录。默认创建桌面和开始菜单快捷方式。更新前退出 JKmaster，再安装到原目录；更新会保留本机项目、收藏索引、标签和设置。
 
 在安装目录双击 uninstall 快捷方式可卸载。请保留它所指向的 unins000.exe 和 unins000.dat。卸载不会删除用户媒体、附属资料或本机收藏数据。
 
@@ -42,14 +50,16 @@ Windows 视频与图片收藏查看器，支持项目隔离、标签筛选、评
 
 媒体旁的 原文件名.jkmeta.json 保存标题、标签、评语、收藏状态、播放进度、旋转方向、封面和项目归属；.bak 保存上一次成功写入的版本。迁移时将媒体、JSON 和封面一起复制，保持相对位置后导入新目录。
 
-本机 %LOCALAPPDATA%\JKplayer\ 保存 projects.json 项目列表、索引、标签队列和播放设置。默认项目沿用根目录；新增项目的数据位于 projects\项目ID\。请备份整个本机数据目录及媒体旁的资料。高级用户可通过环境变量 JKPLAYER_DATA_DIR 指定本机数据目录。
+本机 %LOCALAPPDATA%\JKmaster\ 保存 projects.json 项目列表、索引、标签队列和播放设置。默认项目沿用根目录；新增项目的数据位于 projects\项目ID\。请备份整个本机数据目录及媒体旁的资料。高级用户可通过环境变量 JKMASTER_DATA_DIR 指定本机数据目录。
+
+应用只使用 `JKMASTER_DATA_DIR` 作为可选数据目录覆盖，媒体资料格式标识为 `jkmaster.media`。`.jkmeta.json` 后缀保持不变。
 
 保存前会核对资料是否被外部修改，发生冲突时停止覆盖并保留编辑内容；请先复制未保存的评语，再重新打开核对。请勿同时用多个程序编辑同一份资料。播放进度定期及在暂停、切换和正常退出时保存，异常退出可能丢失最后一小段进度。
 
 ## 第三方组件
 
-随软件保留 libmpv、uosc 和 .NET 的许可证及依赖版本记录。播放引擎使用 LGPLv3 动态库，未修改上游源码：
+随软件保留 libmpv、uosc 和 .NET 的许可证及依赖版本记录。播放引擎使用 LGPL-2.1-or-later 动态库，未修改上游源码：
 
-- mpv 来源及源码：https://github.com/mpv-player/mpv （当前构建提交 77e8f9cfa）；二进制来源和校验值见 dependency.json，许可证见 LICENSE.LGPL。
-- uosc 5.13.0 源码：https://github.com/tomasklaen/uosc/tree/5.13.0 ，版本记录与许可证位于 player-config。
+- mpv 来源及源码：https://github.com/mpv-player/mpv （当前使用稳定版 v0.42.0）；二进制来源和校验值见 dependency.json，许可证见 native/LICENSE.LGPL。源码构建缺少 DLL 时，标准构建脚本会自动下载并校验后继续。
+- uosc 5.13.0 源码：https://github.com/tomasklaen/uosc/tree/5.13.0 ，版本、下载地址和校验值记录在 `player-config/dependency.json`。源码构建缺少 ziggy 运行文件时会自动下载并校验。
 - .NET 运行环境许可证和第三方声明位于 licenses。

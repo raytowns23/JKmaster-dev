@@ -1,15 +1,38 @@
-**/bin/
-**/obj/
-.buildhome/
-.packages/
-.tools/
-.dev-data/
-artifacts/
-dist/
-.recovery/raw/
-.recovery/roundtrip/
-.recovery/check-hosts/
-.vs/
+# .NET build, package, publish, and test output
+**/[Bb]in/
+**/[Oo]bj/
+/.buildhome/
+/.packages/
+/artifacts/
+/dist/
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE and per-user workspace state
+/.vs/
+/.idea/
 *.user
-native/*.dll
-backups/
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# Downloaded native/runtime dependencies (kept reproducible by manifests)
+/native/*.dll
+/player-config/scripts/uosc/bin/
+
+# Local tools, application data, recovery output, and backups
+/.tools/
+/.dev-data/
+/.recovery/
+/backups/
+
+# Local-only planning, experiment records, and personal notes
+/.local-notes/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

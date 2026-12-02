@@ -1,0 +1,22 @@
+# JKmaster targets Windows. Keep repository text normalized while checking it
+# out with Windows-native CRLF line endings.
+* text=auto eol=crlf
+
+# Binary assets and recovery baselines must never be line-ending normalized.
+*.dll binary
+*.exe binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.wav binary
+*.avi binary
+*.mp3 binary
+*.mp4 binary
+*.otf binary
+*.ttf binary
+*.zip binary
+*.7z binary
+
